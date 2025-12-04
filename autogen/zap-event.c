@@ -23,19 +23,7 @@ WEAK(void sl_zigbee_af_identify_cluster_server_tick_cb(uint8_t endpoint))
 {
 }
 
-WEAK(void sl_zigbee_af_on_off_cluster_server_tick_cb(uint8_t endpoint))
-{
-}
-
 WEAK(void sl_zigbee_af_level_control_cluster_server_tick_cb(uint8_t endpoint))
-{
-}
-
-WEAK(void sl_zigbee_af_ota_bootload_cluster_client_tick_cb(uint8_t endpoint))
-{
-}
-
-WEAK(void sl_zigbee_af_color_control_cluster_server_tick_cb(uint8_t endpoint))
 {
 }
 
